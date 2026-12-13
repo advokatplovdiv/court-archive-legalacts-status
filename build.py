@@ -14,7 +14,8 @@ for r in REPOS:
     upd[r] = s.get("updated", "")
     for t in s["tasks"]:
         rows.append(dict(t, repo=r.replace("court-archive-legalacts-", "")))
-rows.sort(key=lambda t: (t["phase"], KIND.get(t["court"].split("_")[0], 9)))
+ORDER = {c: i for i, c in enumerate(json.load(open("order.json")))}
+rows.sort(key=lambda t: (t["phase"], ORDER.get(t["court"], 999)))
 mark = {"готово": "✅ готово", "върви": "▶️ върви", "чака": "⏳ чака"}
 out = ["# Сваляне от legalacts.justice.bg — обща таблица", "",
        f"Обновено: {dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} (данните на всяко хранилище — от последния му запис).", "",
