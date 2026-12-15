@@ -2,7 +2,7 @@
 import datetime as dt, json, urllib.request
 REPOS = ["court-archive-legalacts-rs-plovdiv", "court-archive-legalacts-os-plovdiv",
          "court-archive-legalacts-adms-plovdiv", "court-archive-legalacts-as-plovdiv"] + \
-        [f"court-archive-legalacts-w{i}" for i in range(1, 11)]
+        [f"court-archive-legalacts-w{i}" for i in range(1, 13)]
 KIND = {"os": 0, "sgs": 0, "as": 1, "adms": 2, "rs": 3}
 rows, upd = [], {}
 for r in REPOS:
