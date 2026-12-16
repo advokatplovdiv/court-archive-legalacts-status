@@ -1,8 +1,8 @@
 # Сваляне от legalacts.justice.bg — обща таблица
 
-Обновено: 2026-12-16 06:34 UTC (данните на всяко хранилище — от последния му запис).
+Обновено: 2026-12-16 06:40 UTC (данните на всяко хранилище — от последния му запис).
 
-Общо: **173 710** решения/присъди и **121 366** други акта.
+Общо: **173 745** решения/присъди и **121 406** други акта.
 
 ## Поредност (прочети преди да пипаш опашките)
 
@@ -78,7 +78,7 @@
 | 1 | АдмС Търговище | 2020-2015 | ⏳ чака |  |  |  | w8 |
 | 1 | АдмС Силистра | 2020-2015 | ⏳ чака |  |  |  | w1 |
 | 1 | СРС | 2020-2015 | ⏳ чака |  |  |  | w2 |
-| 1 | РС Пловдив | 2020-2010 | ▶️ върви | 2018 вид 01 № 6970 | 8781 | 4026 | rs-plovdiv |
+| 1 | РС Пловдив | 2020-2010 | ▶️ върви | 2018 вид 01 № 7414 | 8816 | 4066 | rs-plovdiv |
 | 1 | РС Варна | 2020-2015 | ⏳ чака |  |  |  | w3 |
 | 1 | РС Бургас | 2020-2015 | ⏳ чака |  |  |  | w4 |
 | 1 | РС Плевен | 2020-2015 | ⏳ чака |  |  |  | w5 |
@@ -372,8 +372,8 @@
 
 ## Хранилища — последен запис
 
-- court-archive-legalacts-rs-plovdiv: 2026-12-16 06:08 UTC
-- court-archive-legalacts-os-plovdiv: 2026-12-16 06:20 UTC
+- court-archive-legalacts-rs-plovdiv: 2026-12-16 06:38 UTC
+- court-archive-legalacts-os-plovdiv: 2026-12-16 06:35 UTC
 - court-archive-legalacts-adms-plovdiv: 2026-12-16 06:29 UTC
 - court-archive-legalacts-as-plovdiv: 2026-12-15 11:58 UTC
 - court-archive-legalacts-w1: 2026-12-16 06:28 UTC
@@ -385,7 +385,7 @@
 - court-archive-legalacts-w7: 2026-12-16 06:31 UTC
 - court-archive-legalacts-w8: 2026-12-16 06:12 UTC
 - court-archive-legalacts-w9: 2026-12-16 06:18 UTC
-- court-archive-legalacts-w10: 2026-12-16 06:24 UTC
+- court-archive-legalacts-w10: 2026-12-16 06:37 UTC
 - court-archive-legalacts-w11: 2026-12-16 06:30 UTC
 - court-archive-legalacts-w12: 2026-12-16 06:27 UTC
 - court-archive-legalacts-w13: няма данни (HTTPError)
