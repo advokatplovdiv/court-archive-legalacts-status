@@ -1,0 +1,28 @@
+name: search (raw)
+on:
+  push:
+    paths: ["search/query.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: search
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy archive
+        run: |
+          date +%s > /tmp/t0
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/advokatplovdiv/court-archive-legalacts-adms-plovdiv /tmp/a
+          cd /tmp/a && git sparse-checkout set data/adms_plovdiv
+          echo "копиране: $(( $(date +%s) - $(cat /tmp/t0) )) сек" > /tmp/copy.txt
+      - name: Search
+        run: |
+          python search/search_raw.py /tmp/a/data/adms_plovdiv search/query.json > /tmp/res.txt
+          { cat /tmp/copy.txt; cat /tmp/res.txt; } > search/result.txt
+          git config user.name archive-bot; git config user.email archive-bot@users.noreply.github.com
+          git add search/result.txt; git commit -q -m "търсене: резултат"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
