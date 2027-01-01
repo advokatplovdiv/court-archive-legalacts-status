@@ -1,0 +1,15 @@
+fe487aa7-4d5c-4d1c-87f0-a21354e783de missing Решение 21.07.2015	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+4e978221-ee4a-4698-8a47-20914b05c1aa missing Решение 09.12.2022	HTTP 200	0 байта	f5=False	без скрипта=0	b''	text/html
+629faa98-6498-47e0-89b3-ad7b58f5280e missing Решение 25.11.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+c9c02327-cd9b-4360-a7ad-29fe0274e293 missing Решение 25.10.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+6b3b9499-249d-41a1-b7c6-45cea72d2e40 missing Решение 04.10.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+06016e9f-d8d8-474b-9053-b6647ffbb8bf missing Решение 12.07.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+cfcbfc97-969e-4b12-a2b2-6de19ab71697 missing Решение 13.06.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+700741c7-e02b-43c7-bd9e-e0dbedab1918 missing Решение 16.05.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+a13f3d86-7a7f-4a1c-8ad7-cccd93ef4495 missing Решение 19.04.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+6e506d80-845f-40b8-9db4-87c80f409ecc missing Решение 14.03.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+2449a564-84aa-4986-912f-91d4334c44c9 missing Определение 29.12.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+328f99f8-6909-4084-9c0e-84c0b4265580 missing Определение 19.12.2022	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+f4328e6b-65dc-4ae2-8a5f-2f2c8010a641 covered Решение 14.09.2015	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+d2a9698d-4e59-43ab-8f8b-4694480a6eb6 covered Решение 17.08.2020	HTTP 200	1559 байта	f5=True	без скрипта=0	b'<script '	text/html
+041acdd1-1dfd-48d9-99f0-b447c933f263 covered Решение 20.12.2021	HTTP 200	0 байта	f5=False	без скрипта=0	b''	text/html
