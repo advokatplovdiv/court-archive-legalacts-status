@@ -1,0 +1,18 @@
+name: scan bad records
+on:
+  push:
+    paths: ["search/scan_bad.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python search/scan_bad.py
+          git config user.name archive-bot; git config user.email archive-bot@users.noreply.github.com
+          git add search/scan_bad.txt; git commit -q -m "проверка за повредени записи: резултат"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
