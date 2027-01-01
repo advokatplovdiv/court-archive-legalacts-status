@@ -1,0 +1,694 @@
+хранилища: 67
+court-archive	os_plovdiv	актове 22494	защитна страница 0	празен текст 2
+court-archive	rs_plovdiv	актове 73049	защитна страница 0	празен текст 0
+court-archive	(30 сек)
+court-archive-2	adms_plovdiv	актове 70798	защитна страница 9769	празен текст 8
+court-archive-2	cjeu	актове 26112	защитна страница 0	празен текст 0
+court-archive-2	vas	актове 44052	защитна страница 0	празен текст 0
+court-archive-2	(50 сек)
+court-archive-as-plovdiv	as_burgas	актове 7511	защитна страница 0	празен текст 0
+court-archive-as-plovdiv	as_plovdiv	актове 16092	защитна страница 0	празен текст 1
+court-archive-as-plovdiv	as_sofia	актове 13862	защитна страница 0	празен текст 0
+court-archive-as-plovdiv	as_varna	актове 26391	защитна страница 0	празен текст 0
+court-archive-as-plovdiv	as_vtarnovo	актове 4903	защитна страница 0	празен текст 0
+court-archive-as-plovdiv	(26 сек)
+court-archive-as-sofia	as_sofia	актове 13095	защитна страница 0	празен текст 0
+court-archive-as-sofia	(10 сек)
+court-archive-blagoevgrad	adms_blagoevgrad	актове 7934	защитна страница 0	празен текст 0
+court-archive-blagoevgrad	os_blagoevgrad	актове 31426	защитна страница 0	празен текст 0
+court-archive-blagoevgrad	(10 сек)
+court-archive-burgas	adms_burgas	актове 54645	защитна страница 0	празен текст 0
+court-archive-burgas	os_burgas	актове 16388	защитна страница 0	празен текст 0
+court-archive-burgas	(15 сек)
+court-archive-daily	adms_blagoevgrad	актове 305	защитна страница 0	празен текст 0
+court-archive-daily	adms_burgas	актове 1505	защитна страница 0	празен текст 0
+court-archive-daily	adms_dobrich	актове 351	защитна страница 0	празен текст 0
+court-archive-daily	adms_gabrovo	актове 198	защитна страница 0	празен текст 0
+court-archive-daily	adms_haskovo	актове 257	защитна страница 0	празен текст 0
+court-archive-daily	adms_kardzhali	актове 425	защитна страница 0	празен текст 0
+court-archive-daily	adms_kyustendil	актове 118	защитна страница 0	празен текст 0
+court-archive-daily	adms_lovech	актове 66	защитна страница 0	празен текст 0
+court-archive-daily	adms_montana	актове 72	защитна страница 0	празен текст 0
+court-archive-daily	adms_pazardzhik	актове 519	защитна страница 0	празен текст 0
+court-archive-daily	adms_pernik	актове 95	защитна страница 0	празен текст 0
+court-archive-daily	adms_pleven	актове 533	защитна страница 0	празен текст 0
+court-archive-daily	adms_plovdiv	актове 1894	защитна страница 0	празен текст 0
+court-archive-daily	adms_razgrad	актове 186	защитна страница 0	празен текст 0
+court-archive-daily	adms_ruse	актове 338	защитна страница 0	празен текст 0
+court-archive-daily	adms_shumen	актове 276	защитна страница 0	празен текст 0
+court-archive-daily	adms_silistra	актове 143	защитна страница 0	празен текст 0
+court-archive-daily	adms_sliven	актове 139	защитна страница 0	празен текст 0
+court-archive-daily	adms_smolyan	актове 84	защитна страница 0	празен текст 0
+court-archive-daily	adms_sofia_o	актове 585	защитна страница 0	празен текст 0
+court-archive-daily	adms_stzagora	актове 693	защитна страница 0	празен текст 0
+court-archive-daily	adms_targovishte	актове 243	защитна страница 0	празен текст 0
+court-archive-daily	adms_varna	актове 1770	защитна страница 0	празен текст 0
+court-archive-daily	adms_vidin	актове 70	защитна страница 0	празен текст 0
+court-archive-daily	adms_vratsa	актове 76	защитна страница 0	празен текст 0
+court-archive-daily	adms_vtarnovo	актове 491	защитна страница 0	празен текст 0
+court-archive-daily	adms_yambol	актове 212	защитна страница 0	празен текст 0
+court-archive-daily	as_burgas	актове 128	защитна страница 0	празен текст 0
+court-archive-daily	as_plovdiv	актове 204	защитна страница 0	празен текст 0
+court-archive-daily	as_sofia	актове 597	защитна страница 0	празен текст 0
+court-archive-daily	as_varna	актове 215	защитна страница 0	празен текст 0
+court-archive-daily	as_vtarnovo	актове 113	защитна страница 0	празен текст 0
+court-archive-daily	cjeu	актове 54	защитна страница 0	празен текст 0
+court-archive-daily	os_blagoevgrad	актове 927	защитна страница 0	празен текст 0
+court-archive-daily	os_burgas	актове 262	защитна страница 0	празен текст 0
+court-archive-daily	os_dobrich	актове 103	защитна страница 0	празен текст 0
+court-archive-daily	os_gabrovo	актове 78	защитна страница 0	празен текст 0
+court-archive-daily	os_haskovo	актове 148	защитна страница 0	празен текст 0
+court-archive-daily	os_kardzhali	актове 60	защитна страница 0	празен текст 0
+court-archive-daily	os_kyustendil	актове 117	защитна страница 0	празен текст 0
+court-archive-daily	os_lovech	актове 113	защитна страница 0	празен текст 0
+court-archive-daily	os_montana	актове 87	защитна страница 0	празен текст 0
+court-archive-daily	os_pazardzhik	актове 418	защитна страница 0	празен текст 0
+court-archive-daily	os_pernik	актове 513	защитна страница 0	празен текст 0
+court-archive-daily	os_pleven	актове 223	защитна страница 0	празен текст 0
+court-archive-daily	os_plovdiv	актове 534	защитна страница 0	празен текст 0
+court-archive-daily	os_razgrad	актове 80	защитна страница 0	празен текст 0
+court-archive-daily	os_ruse	актове 112	защитна страница 0	празен текст 0
+court-archive-daily	os_shumen	актове 124	защитна страница 0	празен текст 0
+court-archive-daily	os_silistra	актове 29	защитна страница 0	празен текст 0
+court-archive-daily	os_sliven	актове 178	защитна страница 0	празен текст 0
+court-archive-daily	os_smolyan	актове 103	защитна страница 0	празен текст 0
+court-archive-daily	os_sofia	актове 200	защитна страница 0	празен текст 0
+court-archive-daily	os_stzagora	актове 129	защитна страница 0	празен текст 0
+court-archive-daily	os_targovishte	актове 72	защитна страница 0	празен текст 0
+court-archive-daily	os_varna	актове 2718	защитна страница 0	празен текст 0
+court-archive-daily	os_vidin	актове 123	защитна страница 0	празен текст 0
+court-archive-daily	os_vratsa	актове 130	защитна страница 0	празен текст 0
+court-archive-daily	os_vtarnovo	актове 147	защитна страница 0	празен текст 0
+court-archive-daily	os_yambol	актове 64	защитна страница 0	празен текст 0
+court-archive-daily	rs_ardino	актове 20	защитна страница 0	празен текст 0
+court-archive-daily	rs_asenovgrad	актове 156	защитна страница 0	празен текст 0
+court-archive-daily	rs_balchik	актове 19	защитна страница 0	празен текст 0
+court-archive-daily	rs_belogradchik	актове 26	защитна страница 0	празен текст 0
+court-archive-daily	rs_berkovitsa	актове 107	защитна страница 0	празен текст 0
+court-archive-daily	rs_blagoevgrad	актове 729	защитна страница 0	празен текст 0
+court-archive-daily	rs_botevgrad	актове 138	защитна страница 0	празен текст 0
+court-archive-daily	rs_breznik	актове 208	защитна страница 0	празен текст 0
+court-archive-daily	rs_bslatina	актове 36	защитна страница 0	празен текст 0
+court-archive-daily	rs_burgas	актове 459	защитна страница 0	празен текст 0
+court-archive-daily	rs_byala	актове 56	защитна страница 0	празен текст 0
+court-archive-daily	rs_chbryag	актове 47	защитна страница 0	празен текст 0
+court-archive-daily	rs_chepelare	актове 44	защитна страница 0	празен текст 0
+court-archive-daily	rs_chirpan	актове 34	защитна страница 0	празен текст 0
+court-archive-daily	rs_devin	актове 86	защитна страница 0	празен текст 0
+court-archive-daily	rs_devnya	актове 242	защитна страница 0	празен текст 0
+court-archive-daily	rs_dimitrovgrad	актове 85	защитна страница 0	празен текст 0
+court-archive-daily	rs_dobrich	актове 565	защитна страница 0	празен текст 0
+court-archive-daily	rs_dryanovo	актове 18	защитна страница 0	празен текст 0
+court-archive-daily	rs_dulovo	актове 36	защитна страница 0	празен текст 0
+court-archive-daily	rs_dupnitsa	актове 142	защитна страница 0	празен текст 0
+court-archive-daily	rs_elena	актове 28	защитна страница 0	празен текст 0
+court-archive-daily	rs_elhovo	актове 21	защитна страница 0	празен текст 0
+court-archive-daily	rs_etropole	актове 22	защитна страница 0	празен текст 0
+court-archive-daily	rs_gabrovo	актове 52	защитна страница 0	празен текст 0
+court-archive-daily	rs_galabovo	актове 27	защитна страница 0	празен текст 0
+court-archive-daily	rs_gdelchev	актове 94	защитна страница 0	празен текст 0
+court-archive-daily	rs_goryahovitsa	актове 528	защитна страница 0	празен текст 0
+court-archive-daily	rs_gtoshevo	актове 19	защитна страница 0	празен текст 0
+court-archive-daily	rs_harmanli	актове 82	защитна страница 0	празен текст 0
+court-archive-daily	rs_haskovo	актове 170	защитна страница 0	празен текст 0
+court-archive-daily	rs_ihtiman	актове 8	защитна страница 0	празен текст 0
+court-archive-daily	rs_isperih	актове 75	защитна страница 0	празен текст 0
+court-archive-daily	rs_ivaylovgrad	актове 1	защитна страница 0	празен текст 0
+court-archive-daily	rs_kardzhali	актове 177	защитна страница 0	празен текст 0
+court-archive-daily	rs_karlovo	актове 209	защитна страница 0	празен текст 0
+court-archive-daily	rs_karnobat	актове 33	защитна страница 0	празен текст 0
+court-archive-daily	rs_kavarna	актове 48	защитна страница 0	празен текст 1
+court-archive-daily	rs_kazanlak	актове 394	защитна страница 0	празен текст 0
+court-archive-daily	rs_knezha	актове 200	защитна страница 0	празен текст 0
+court-archive-daily	rs_kostinbrod	актове 57	защитна страница 0	празен текст 0
+court-archive-daily	rs_kotel	актове 258	защитна страница 0	празен текст 0
+court-archive-daily	rs_kozloduy	актове 28	защитна страница 0	празен текст 0
+court-archive-daily	rs_krumovgrad	актове 95	защитна страница 0	празен текст 0
+court-archive-daily	rs_kubrat	актове 31	защитна страница 0	празен текст 0
+court-archive-daily	rs_kula	актове 192	защитна страница 0	празен текст 0
+court-archive-daily	rs_kyustendil	актове 392	защитна страница 0	празен текст 0
+court-archive-daily	rs_levski	актове 73	защитна страница 0	празен текст 0
+court-archive-daily	rs_lom	актове 333	защитна страница 0	празен текст 0
+court-archive-daily	rs_lovech	актове 132	защитна страница 0	празен текст 0
+court-archive-daily	rs_lukovit	актове 14	защитна страница 0	празен текст 0
+court-archive-daily	rs_madan	актове 75	защитна страница 0	празен текст 0
+court-archive-daily	rs_mezdra	актове 36	защитна страница 0	празен текст 0
+court-archive-daily	rs_momchilgrad	актове 7	защитна страница 0	празен текст 0
+court-archive-daily	rs_montana	актове 118	защитна страница 0	празен текст 0
+court-archive-daily	rs_mtarnovo	актове 42	защитна страница 0	празен текст 0
+court-archive-daily	rs_nesebar	актове 95	защитна страница 0	празен текст 0
+court-archive-daily	rs_nikopol	актове 5	защитна страница 0	празен текст 0
+court-archive-daily	rs_npazar	актове 242	защитна страница 0	празен текст 0
+court-archive-daily	rs_nzagora	актове 79	защитна страница 0	празен текст 0
+court-archive-daily	rs_omurtag	актове 19	защитна страница 0	празен текст 0
+court-archive-daily	rs_oryahovo	актове 13	защитна страница 0	празен текст 0
+court-archive-daily	rs_panagyurishte	актове 2	защитна страница 0	празен текст 0
+court-archive-daily	rs_parvomay	актове 49	защитна страница 0	празен текст 0
+court-archive-daily	rs_pavlikeni	актове 29	защитна страница 0	празен текст 0
+court-archive-daily	rs_pazardzhik	актове 569	защитна страница 0	празен текст 0
+court-archive-daily	rs_pernik	актове 199	защитна страница 0	празен текст 0
+court-archive-daily	rs_peshtera	актове 258	защитна страница 0	празен текст 0
+court-archive-daily	rs_petrich	актове 109	защитна страница 0	празен текст 0
+court-archive-daily	rs_pirdop	актове 27	защитна страница 0	празен текст 0
+court-archive-daily	rs_pleven	актове 641	защитна страница 0	празен текст 0
+court-archive-daily	rs_plovdiv	актове 1316	защитна страница 0	празен текст 0
+court-archive-daily	rs_pomorie	актове 57	защитна страница 0	празен текст 0
+court-archive-daily	rs_popovo	актове 32	защитна страница 0	празен текст 0
+court-archive-daily	rs_provadiya	актове 99	защитна страница 0	празен текст 0
+court-archive-daily	rs_radnevo	актове 61	защитна страница 0	празен текст 0
+court-archive-daily	rs_radomir	актове 56	защитна страница 0	празен текст 0
+court-archive-daily	rs_razgrad	актове 358	защитна страница 0	празен текст 0
+court-archive-daily	rs_razlog	актове 152	защитна страница 0	празен текст 0
+court-archive-daily	rs_ruse	актове 300	защитна страница 0	празен текст 0
+court-archive-daily	rs_samokov	актове 43	защитна страница 0	празен текст 0
+court-archive-daily	rs_sandanski	актове 77	защитна страница 0	празен текст 0
+court-archive-daily	rs_sevlievo	актове 69	защитна страница 0	празен текст 0
+court-archive-daily	rs_shumen	актове 145	защитна страница 0	празен текст 0
+court-archive-daily	rs_silistra	актове 22	защитна страница 0	празен текст 0
+court-archive-daily	rs_sliven	актове 454	защитна страница 0	празен текст 0
+court-archive-daily	rs_slivnitsa	актове 48	защитна страница 0	празен текст 0
+court-archive-daily	rs_smolyan	актове 159	защитна страница 0	празен текст 0
+court-archive-daily	rs_sredets	актове 28	защитна страница 0	празен текст 0
+court-archive-daily	rs_stzagora	актове 203	защитна страница 0	празен текст 0
+court-archive-daily	rs_svilengrad	актове 102	защитна страница 0	празен текст 0
+court-archive-daily	rs_svishtov	актове 82	защитна страница 0	празен текст 0
+court-archive-daily	rs_svoge	актове 26	защитна страница 0	празен текст 0
+court-archive-daily	rs_targovishte	актове 124	защитна страница 0	празен текст 0
+court-archive-daily	rs_tervel	актове 173	защитна страница 0	празен текст 0
+court-archive-daily	rs_teteven	актове 31	защитна страница 0	празен текст 0
+court-archive-daily	rs_topolovgrad	актове 1	защитна страница 0	празен текст 0
+court-archive-daily	rs_tran	актове 2	защитна страница 0	празен текст 0
+court-archive-daily	rs_troyan	актове 44	защитна страница 0	празен текст 0
+court-archive-daily	rs_tryavna	актове 17	защитна страница 0	празен текст 0
+court-archive-daily	rs_tsarevo	актове 28	защитна страница 0	празен текст 0
+court-archive-daily	rs_tutrakan	актове 26	защитна страница 0	празен текст 0
+court-archive-daily	rs_varna	актове 1234	защитна страница 0	празен текст 0
+court-archive-daily	rs_velingrad	актове 101	защитна страница 0	празен текст 0
+court-archive-daily	rs_vidin	актове 467	защитна страница 0	празен текст 0
+court-archive-daily	rs_vpreslav	актове 33	защитна страница 0	празен текст 0
+court-archive-daily	rs_vratsa	актове 711	защитна страница 0	празен текст 0
+court-archive-daily	rs_vtarnovo	актове 577	защитна страница 0	празен текст 0
+court-archive-daily	rs_yambol	актове 190	защитна страница 0	празен текст 0
+court-archive-daily	rs_zlatograd	актове 128	защитна страница 0	празен текст 0
+court-archive-daily	sgs	актове 2029	защитна страница 0	празен текст 0
+court-archive-daily	srs	актове 14429	защитна страница 0	празен текст 0
+court-archive-daily	(7 сек)
+court-archive-dela	adms_burgas	актове 2671	защитна страница 0	празен текст 0
+court-archive-dela	adms_pazardzhik	актове 1999	защитна страница 0	празен текст 0
+court-archive-dela	adms_pleven	актове 1743	защитна страница 0	празен текст 0
+court-archive-dela	adms_plovdiv	актове 6192	защитна страница 0	празен текст 0
+court-archive-dela	adms_stzagora	актове 830	защитна страница 0	празен текст 0
+court-archive-dela	adms_varna	актове 4228	защитна страница 0	празен текст 0
+court-archive-dela	adms_vratsa	актове 859	защитна страница 0	празен текст 0
+court-archive-dela	adms_yambol	актове 548	защитна страница 0	празен текст 0
+court-archive-dela	as_burgas	актове 95	защитна страница 0	празен текст 0
+court-archive-dela	as_plovdiv	актове 327	защитна страница 0	празен текст 0
+court-archive-dela	as_varna	актове 640	защитна страница 0	празен текст 0
+court-archive-dela	as_vtarnovo	актове 6	защитна страница 0	празен текст 0
+court-archive-dela	os_blagoevgrad	актове 245	защитна страница 0	празен текст 0
+court-archive-dela	os_burgas	актове 9	защитна страница 0	празен текст 0
+court-archive-dela	os_kardzhali	актове 179	защитна страница 0	празен текст 0
+court-archive-dela	os_pazardzhik	актове 473	защитна страница 0	празен текст 0
+court-archive-dela	os_pleven	актове 21	защитна страница 0	празен текст 0
+court-archive-dela	os_plovdiv	актове 10629	защитна страница 0	празен текст 36
+court-archive-dela	os_ruse	актове 257	защитна страница 0	празен текст 0
+court-archive-dela	os_sofia	актове 392	защитна страница 0	празен текст 0
+court-archive-dela	os_stzagora	актове 56	защитна страница 0	празен текст 0
+court-archive-dela	os_yambol	актове 460	защитна страница 0	празен текст 0
+court-archive-dela	rs_plovdiv	актове 8556	защитна страница 0	празен текст 0
+court-archive-dela	rs_varna	актове 753	защитна страница 0	празен текст 0
+court-archive-dela	sgs	актове 15984	защитна страница 0	празен текст 1
+court-archive-dela	srs	актове 9965	защитна страница 0	празен текст 0
+court-archive-dela	(20 сек)
+court-archive-dela-adms	adms_plovdiv	актове 9787	защитна страница 0	празен текст 0
+court-archive-dela-adms	(4 сек)
+court-archive-dela-vas	adms_sliven	актове 2348	защитна страница 0	празен текст 0
+court-archive-dela-vas	adms_vratsa	актове 1093	защитна страница 0	празен текст 0
+court-archive-dela-vas	(2 сек)
+court-archive-dobrich	adms_dobrich	актове 11643	защитна страница 0	празен текст 3
+court-archive-dobrich	adms_silistra	актове 6957	защитна страница 0	празен текст 3
+court-archive-dobrich	os_dobrich	актове 6222	защитна страница 0	празен текст 1
+court-archive-dobrich	os_silistra	актове 3853	защитна страница 0	празен текст 6
+court-archive-dobrich	(7 сек)
+court-archive-gabrovo	adms_gabrovo	актове 7132	защитна страница 0	празен текст 0
+court-archive-gabrovo	adms_lovech	актове 3406	защитна страница 0	празен текст 1
+court-archive-gabrovo	os_gabrovo	актове 4507	защитна страница 0	празен текст 0
+court-archive-gabrovo	os_lovech	актове 5990	защитна страница 0	празен текст 0
+court-archive-gabrovo	(6 сек)
+court-archive-haskovo	adms_haskovo	актове 8223	защитна страница 0	празен текст 0
+court-archive-haskovo	os_haskovo	актове 6622	защитна страница 0	празен текст 0
+court-archive-haskovo	(5 сек)
+court-archive-kardzhali	adms_kardzhali	актове 9876	защитна страница 0	празен текст 0
+court-archive-kardzhali	adms_smolyan	актове 2009	защитна страница 0	празен текст 0
+court-archive-kardzhali	os_kardzhali	актове 2918	защитна страница 0	празен текст 0
+court-archive-kardzhali	os_smolyan	актове 5677	защитна страница 0	празен текст 0
+court-archive-kardzhali	(7 сек)
+court-archive-kyustendil	adms_kyustendil	актове 3082	защитна страница 0	празен текст 0
+court-archive-kyustendil	adms_pernik	актове 3582	защитна страница 0	празен текст 1
+court-archive-kyustendil	os_kyustendil	актове 4982	защитна страница 0	празен текст 37
+court-archive-kyustendil	os_pernik	актове 28258	защитна страница 0	празен текст 0
+court-archive-kyustendil	(9 сек)
+court-archive-legalacts-adms-plovdiv	adms_kardzhali	актове 1159	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	adms_plovdiv	актове 31867	защитна страница 0	празен текст 1
+court-archive-legalacts-adms-plovdiv	adms_shumen	актове 1793	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	adms_sliven	актове 1347	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	adms_yambol	актове 1286	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	os_dobrich	актове 5550	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	os_gabrovo	актове 2130	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	os_haskovo	актове 3794	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	os_sliven	актове 3161	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	rs_asenovgrad	актове 2225	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	rs_dimitrovgrad	актове 1734	защитна страница 0	празен текст 1
+court-archive-legalacts-adms-plovdiv	rs_nesebar	актове 3874	защитна страница 0	празен текст 16
+court-archive-legalacts-adms-plovdiv	rs_plovdiv	актове 2273	защитна страница 0	празен текст 0
+court-archive-legalacts-adms-plovdiv	(22 сек)
+court-archive-legalacts-as-plovdiv	as_plovdiv	актове 12556	защитна страница 0	празен текст 5
+court-archive-legalacts-as-plovdiv	(4 сек)
+court-archive-legalacts-os-plovdiv	adms_montana	актове 2402	защитна страница 0	празен текст 0
+court-archive-legalacts-os-plovdiv	adms_pleven	актове 3130	защитна страница 0	празен текст 0
+court-archive-legalacts-os-plovdiv	adms_ruse	актове 2131	защитна страница 0	празен текст 0
+court-archive-legalacts-os-plovdiv	adms_vratsa	актове 2496	защитна страница 0	празен текст 10
+court-archive-legalacts-os-plovdiv	os_blagoevgrad	актове 7428	защитна страница 0	празен текст 1
+court-archive-legalacts-os-plovdiv	os_kyustendil	актове 4177	защитна страница 0	празен текст 46
+court-archive-legalacts-os-plovdiv	os_plovdiv	актове 36903	защитна страница 0	празен текст 19
+court-archive-legalacts-os-plovdiv	os_razgrad	актове 1829	защитна страница 0	празен текст 7
+court-archive-legalacts-os-plovdiv	os_veliko_tarnovo	актове 5597	защитна страница 0	празен текст 1
+court-archive-legalacts-os-plovdiv	rs_plovdiv	актове 2852	защитна страница 0	празен текст 0
+court-archive-legalacts-os-plovdiv	(20 сек)
+court-archive-legalacts-rs-plovdiv	rs_kardzhali	актове 3805	защитна страница 0	празен текст 6
+court-archive-legalacts-rs-plovdiv	rs_plovdiv	актове 47824	защитна страница 0	празен текст 54
+court-archive-legalacts-rs-plovdiv	rs_razgrad	актове 4312	защитна страница 0	празен текст 2
+court-archive-legalacts-rs-plovdiv	(11 сек)
+court-archive-legalacts-w1	os_sliven	актове 3962	защитна страница 0	празен текст 2
+court-archive-legalacts-w1	os_varna	актове 24897	защитна страница 0	празен текст 11
+court-archive-legalacts-w1	rs_chirpan	актове 1100	защитна страница 0	празен текст 2
+court-archive-legalacts-w1	rs_etropole	актове 845	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_isperih	актове 822	защитна страница 0	празен текст 16
+court-archive-legalacts-w1	rs_kozloduy	актове 1499	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_kubrat	актове 1341	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_lom	актове 2110	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_petrich	актове 1020	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_sliven	актове 8351	защитна страница 0	празен текст 4
+court-archive-legalacts-w1	rs_tutrakan	актове 1047	защитна страница 0	празен текст 0
+court-archive-legalacts-w1	rs_veliko_tarnovo	актове 6546	защитна страница 0	празен текст 30
+court-archive-legalacts-w1	(13 сек)
+court-archive-legalacts-w10	adms_gabrovo	актове 1107	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	adms_pazardzhik	актове 6580	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	adms_pernik	актове 3921	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	adms_silistra	актове 1084	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	adms_sofia_grad	актове 23006	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	adms_veliko_tarnovo	актове 4044	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	as_sofia	актове 168	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	os_ruse	актове 5052	защитна страница 0	празен текст 2
+court-archive-legalacts-w10	os_shumen	актове 3217	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	os_targovishte	актове 3599	защитна страница 0	празен текст 3
+court-archive-legalacts-w10	os_vidin	актове 1887	защитна страница 0	празен текст 0
+court-archive-legalacts-w10	(12 сек)
+court-archive-legalacts-w11	adms_blagoevgrad	актове 9931	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	adms_haskovo	актове 2704	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	adms_ruse	актове 3356	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	adms_shumen	актове 2337	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	adms_veliko_tarnovo	актове 3612	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	adms_vratsa	актове 4344	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	as_varna	актове 5714	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	os_burgas	актове 11806	защитна страница 0	празен текст 2
+court-archive-legalacts-w11	os_pernik	актове 4874	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	os_smolyan	актове 2507	защитна страница 0	празен текст 0
+court-archive-legalacts-w11	os_stara_zagora	актове 4336	защитна страница 0	празен текст 5
+court-archive-legalacts-w11	os_veliko_tarnovo	актове 5099	защитна страница 0	празен текст 9
+court-archive-legalacts-w11	(17 сек)
+court-archive-legalacts-w12	adms_blagoevgrad	актове 8435	защитна страница 0	празен текст 0
+court-archive-legalacts-w12	adms_ruse	актове 371	защитна страница 0	празен текст 0
+court-archive-legalacts-w12	as_veliko_tarnovo	актове 1	защитна страница 0	празен текст 0
+court-archive-legalacts-w12	os_montana	актове 1415	защитна страница 0	празен текст 0
+court-archive-legalacts-w12	os_pazardzhik	актове 10585	защитна страница 0	празен текст 3
+court-archive-legalacts-w12	os_vratsa	актове 4479	защитна страница 0	празен текст 0
+court-archive-legalacts-w12	sgs	актове 19229	защитна страница 0	празен текст 9
+court-archive-legalacts-w12	(10 сек)
+court-archive-legalacts-w13	adms_burgas	актове 16301	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	adms_dobrich	актове 3929	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	adms_montana	актове 3491	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	adms_silistra	актове 1286	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	adms_yambol	актове 2004	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_breznik	актове 587	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_dobrich	актове 6806	защитна страница 0	празен текст 97
+court-archive-legalacts-w13	rs_dryanovo	актове 867	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_ivaylovgrad	актове 264	защитна страница 0	празен текст 1
+court-archive-legalacts-w13	rs_krumovgrad	актове 983	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_pazardzhik	актове 8137	защитна страница 0	празен текст 66
+court-archive-legalacts-w13	rs_tervel	актове 801	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_tran	актове 251	защитна страница 0	празен текст 0
+court-archive-legalacts-w13	rs_vratsa	актове 1105	защитна страница 0	празен текст 2
+court-archive-legalacts-w13	(15 сек)
+court-archive-legalacts-w14	adms_gabrovo	актове 1904	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	adms_kardzhali	актове 1996	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	adms_pazardzhik	актове 3750	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	adms_pleven	актове 6195	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	adms_razgrad	актове 2136	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	adms_vidin	актове 1999	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	as_burgas	актове 1461	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	os_silistra	актове 1531	защитна страница 0	празен текст 163
+court-archive-legalacts-w14	os_sofia_oblast	актове 4410	защитна страница 0	празен текст 1
+court-archive-legalacts-w14	os_yambol	актове 2580	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	rs_devin	актове 145	защитна страница 0	празен текст 1
+court-archive-legalacts-w14	rs_gorna_oryahovitsa	актове 4119	защитна страница 0	празен текст 2
+court-archive-legalacts-w14	rs_kula	актове 783	защитна страница 0	празен текст 1
+court-archive-legalacts-w14	rs_madan	актове 494	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	rs_malko_tarnovo	актове 557	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	rs_montana	актове 4034	защитна страница 0	празен текст 6
+court-archive-legalacts-w14	rs_plovdiv	актове 2754	защитна страница 0	празен текст 0
+court-archive-legalacts-w14	rs_targovishte	актове 881	защитна страница 0	празен текст 5
+court-archive-legalacts-w14	rs_zlatograd	актове 681	защитна страница 0	празен текст 4
+court-archive-legalacts-w14	(12 сек)
+court-archive-legalacts-w15	adms_burgas	актове 9300	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_kyustendil	актове 2882	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_pernik	актове 3108	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_smolyan	актове 381	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_stara_zagora	актове 793	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_targovishte	актове 1461	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	adms_vidin	актове 2300	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	os_kardzhali	актове 1822	защитна страница 0	празен текст 1
+court-archive-legalacts-w15	os_lovech	актове 2953	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	os_pleven	актове 3539	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	os_varna	актове 26077	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	rs_ardino	актове 383	защитна страница 0	празен текст 1
+court-archive-legalacts-w15	rs_chepelare	актове 446	защитна страница 0	празен текст 0
+court-archive-legalacts-w15	rs_elena	актове 624	защитна страница 0	празен текст 2
+court-archive-legalacts-w15	rs_topolovgrad	актове 477	защитна страница 0	празен текст 1
+court-archive-legalacts-w15	rs_tryavna	актове 636	защитна страница 0	празен текст 1
+court-archive-legalacts-w15	(13 сек)
+court-archive-legalacts-w2	os_burgas	актове 14068	защитна страница 0	празен текст 6
+court-archive-legalacts-w2	os_kardzhali	актове 889	защитна страница 0	празен текст 0
+court-archive-legalacts-w2	os_silistra	актове 2180	защитна страница 0	празен текст 45
+court-archive-legalacts-w2	rs_sofia	актове 27488	защитна страница 0	празен текст 0
+court-archive-legalacts-w2	(9 сек)
+court-archive-legalacts-w3	as_sofia	актове 12186	защитна страница 0	празен текст 249
+court-archive-legalacts-w3	os_blagoevgrad	актове 5937	защитна страница 0	празен текст 17
+court-archive-legalacts-w3	os_dobrich	актове 5115	защитна страница 0	празен текст 3
+court-archive-legalacts-w3	os_vidin	актове 2621	защитна страница 0	празен текст 0
+court-archive-legalacts-w3	rs_elin_pelin	актове 1603	защитна страница 0	празен текст 0
+court-archive-legalacts-w3	rs_karlovo	актове 2419	защитна страница 0	празен текст 0
+court-archive-legalacts-w3	rs_mezdra	актове 2119	защитна страница 0	празен текст 1
+court-archive-legalacts-w3	rs_pomorie	актове 349	защитна страница 0	празен текст 0
+court-archive-legalacts-w3	rs_varna	актове 27625	защитна страница 0	празен текст 15
+court-archive-legalacts-w3	rs_velingrad	актове 2765	защитна страница 0	празен текст 5
+court-archive-legalacts-w3	(16 сек)
+court-archive-legalacts-w4	as_varna	актове 7077	защитна страница 0	празен текст 0
+court-archive-legalacts-w4	os_stara_zagora	актове 4197	защитна страница 0	празен текст 0
+court-archive-legalacts-w4	os_vratsa	актове 4473	защитна страница 0	празен текст 3
+court-archive-legalacts-w4	os_yambol	актове 2564	защитна страница 0	празен текст 2
+court-archive-legalacts-w4	rs_burgas	актове 23942	защитна страница 0	празен текст 14
+court-archive-legalacts-w4	rs_cherven_bryag	актове 2000	защитна страница 0	празен текст 9
+court-archive-legalacts-w4	rs_dulovo	актове 1007	защитна страница 0	празен текст 0
+court-archive-legalacts-w4	rs_elhovo	актове 1271	защитна страница 0	празен текст 0
+court-archive-legalacts-w4	rs_ihtiman	актове 2472	защитна страница 0	празен текст 11
+court-archive-legalacts-w4	rs_kyustendil	актове 4580	защитна страница 0	празен текст 12
+court-archive-legalacts-w4	rs_lukovit	актове 765	защитна страница 0	празен текст 1
+court-archive-legalacts-w4	rs_popovo	актове 1372	защитна страница 0	празен текст 1
+court-archive-legalacts-w4	(12 сек)
+court-archive-legalacts-w5	adms_haskovo	актове 6311	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	adms_lovech	актове 2501	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	as_veliko_tarnovo	актове 3834	защитна страница 0	празен текст 7
+court-archive-legalacts-w5	os_gabrovo	актове 2023	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	os_kyustendil	актове 3705	защитна страница 0	празен текст 28
+court-archive-legalacts-w5	os_pleven	актове 4657	защитна страница 0	празен текст 1
+court-archive-legalacts-w5	rs_harmanli	актове 1200	защитна страница 0	празен текст 8
+court-archive-legalacts-w5	rs_novi_pazar	актове 2202	защитна страница 0	празен текст 1
+court-archive-legalacts-w5	rs_pleven	актове 11415	защитна страница 0	празен текст 6
+court-archive-legalacts-w5	rs_radomir	актове 1307	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	rs_shumen	актове 7100	защитна страница 0	празен текст 7
+court-archive-legalacts-w5	rs_svoge	актове 359	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	rs_tsarevo	актове 1730	защитна страница 0	празен текст 0
+court-archive-legalacts-w5	rs_vidin	актове 6060	защитна страница 0	празен текст 17
+court-archive-legalacts-w5	(16 сек)
+court-archive-legalacts-w6	adms_stara_zagora	актове 4196	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	as_burgas	актове 3967	защитна страница 0	празен текст 7
+court-archive-legalacts-w6	os_montana	актове 813	защитна страница 0	празен текст 1
+court-archive-legalacts-w6	os_pernik	актове 4793	защитна страница 0	празен текст 18
+court-archive-legalacts-w6	os_ruse	актове 4734	защитна страница 0	празен текст 10
+court-archive-legalacts-w6	rs_aytos	актове 2173	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	rs_blagoevgrad	актове 5040	защитна страница 0	празен текст 15
+court-archive-legalacts-w6	rs_dupnitsa	актове 4419	защитна страница 0	празен текст 6
+court-archive-legalacts-w6	rs_kotel	актове 60	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	rs_levski	актове 1766	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	rs_nova_zagora	актове 1632	защитна страница 0	празен текст 1
+court-archive-legalacts-w6	rs_oryahovo	актове 752	защитна страница 0	празен текст 2
+court-archive-legalacts-w6	rs_ruse	актове 12505	защитна страница 0	празен текст 14
+court-archive-legalacts-w6	rs_svilengrad	актове 2688	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	rs_svishtov	актове 1741	защитна страница 0	празен текст 0
+court-archive-legalacts-w6	(12 сек)
+court-archive-legalacts-w7	adms_sofia_grad	актове 26605	защитна страница 0	празен текст 0
+court-archive-legalacts-w7	os_lovech	актове 4003	защитна страница 0	празен текст 3
+court-archive-legalacts-w7	os_razgrad	актове 2008	защитна страница 0	празен текст 5
+court-archive-legalacts-w7	os_sofia_oblast	актове 5450	защитна страница 0	празен текст 8
+court-archive-legalacts-w7	rs_karnobat	актове 1591	защитна страница 0	празен текст 4
+court-archive-legalacts-w7	rs_sandanski	актове 1017	защитна страница 0	празен текст 0
+court-archive-legalacts-w7	rs_slivnitsa	актове 1286	защитна страница 0	празен текст 10
+court-archive-legalacts-w7	rs_st_zagora	актове 8018	защитна страница 0	празен текст 22
+court-archive-legalacts-w7	rs_troyan	актове 1434	защитна страница 0	празен текст 13
+court-archive-legalacts-w7	(15 сек)
+court-archive-legalacts-w8	adms_sliven	актове 2447	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	adms_varna	актове 19048	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	os_haskovo	актове 4279	защитна страница 0	празен текст 4
+court-archive-legalacts-w8	os_shumen	актове 3177	защитна страница 0	празен текст 2
+court-archive-legalacts-w8	os_smolyan	актове 2071	защитна страница 0	празен текст 4
+court-archive-legalacts-w8	rs_byala	актове 1584	защитна страница 0	празен текст 3
+court-archive-legalacts-w8	rs_gen_toshevo	актове 728	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	rs_kavarna	актове 1171	защитна страница 0	празен текст 1
+court-archive-legalacts-w8	rs_knezha	актове 1091	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	rs_lovech	актове 4234	защитна страница 0	празен текст 5
+court-archive-legalacts-w8	rs_pernik	актове 11240	защитна страница 0	празен текст 5
+court-archive-legalacts-w8	rs_peshtera	актове 2858	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	rs_smolyan	актове 752	защитна страница 0	празен текст 1
+court-archive-legalacts-w8	rs_veliki_preslav	актове 1158	защитна страница 0	празен текст 0
+court-archive-legalacts-w8	(17 сек)
+court-archive-legalacts-w9	rs_haskovo	актове 702	защитна страница 0	празен текст 14
+court-archive-legalacts-w9	sgs	актове 33507	защитна страница 0	празен текст 23
+court-archive-legalacts-w9	(12 сек)
+court-archive-montana	adms_montana	актове 2974	защитна страница 0	празен текст 0
+court-archive-montana	adms_razgrad	актове 6553	защитна страница 0	празен текст 0
+court-archive-montana	os_montana	актове 3865	защитна страница 0	празен текст 0
+court-archive-montana	os_razgrad	актове 4498	защитна страница 0	празен текст 0
+court-archive-montana	(6 сек)
+court-archive-os-burgas	os_burgas	актове 7142	защитна страница 0	празен текст 1
+court-archive-os-burgas	(3 сек)
+court-archive-os-plovdiv	os_plovdiv	актове 10734	защитна страница 0	празен текст 7
+court-archive-os-plovdiv	(3 сек)
+court-archive-os-varna	os_varna	актове 115648	защитна страница 0	празен текст 0
+court-archive-os-varna	(33 сек)
+court-archive-pazardzhik	adms_pazardzhik	актове 30355	защитна страница 1	празен текст 0
+court-archive-pazardzhik	os_pazardzhik	актове 33705	защитна страница 0	празен текст 0
+court-archive-pazardzhik	(14 сек)
+court-archive-pleven	adms_pleven	актове 20462	защитна страница 1400	празен текст 0
+court-archive-pleven	os_pleven	актове 9566	защитна страница 1	празен текст 0
+court-archive-pleven	(6 сек)
+court-archive-rs-blagoevgrad	rs_blagoevgrad	актове 4955	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_dupnitsa	актове 1385	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_gdelchev	актове 911	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_kyustendil	актове 6775	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_petrich	актове 1147	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_razlog	актове 2133	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	rs_sandanski	актове 984	защитна страница 0	празен текст 0
+court-archive-rs-blagoevgrad	(5 сек)
+court-archive-rs-burgas	rs_aytos	актове 961	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_burgas	актове 11171	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_karnobat	актове 660	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_mtarnovo	актове 968	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_nesebar	актове 1846	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_pomorie	актове 1305	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_sredets	актове 690	защитна страница 0	празен текст 0
+court-archive-rs-burgas	rs_tsarevo	актове 1051	защитна страница 0	празен текст 0
+court-archive-rs-burgas	(4 сек)
+court-archive-rs-dobrich	rs_balchik	актове 845	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	rs_devnya	актове 3992	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	rs_dobrich	актове 6622	защитна страница 0	празен текст 1
+court-archive-rs-dobrich	rs_gtoshevo	актове 697	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	rs_kavarna	актове 713	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	rs_provadiya	актове 2053	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	rs_tervel	актове 2035	защитна страница 0	празен текст 0
+court-archive-rs-dobrich	(4 сек)
+court-archive-rs-kardzhali	rs_ardino	актове 1413	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_chepelare	актове 1054	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_devin	актове 1570	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_ivaylovgrad	актове 152	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_kardzhali	актове 3930	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_krumovgrad	актове 2573	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_madan	актове 1857	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_momchilgrad	актове 841	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_smolyan	актове 4707	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	rs_zlatograd	актове 2110	защитна страница 0	празен текст 0
+court-archive-rs-kardzhali	(7 сек)
+court-archive-rs-pazardzhik	rs_asenovgrad	актове 2329	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_karlovo	актове 1695	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_panagyurishte	актове 341	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_parvomay	актове 781	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_pazardzhik	актове 10357	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_peshtera	актове 2959	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	rs_velingrad	актове 807	защитна страница 0	празен текст 0
+court-archive-rs-pazardzhik	(4 сек)
+court-archive-rs-ruse	rs_blagoevgrad	актове 6775	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_byala	актове 2777	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_chbryag	актове 3312	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_dupnitsa	актове 6189	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_gdelchev	актове 2401	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_kyustendil	актове 5422	защитна страница 0	празен текст 4
+court-archive-rs-ruse	rs_levski	актове 2691	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_lovech	актове 6026	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_lukovit	актове 1362	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_nikopol	актове 739	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_petrich	актове 3470	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_pleven	актове 24607	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_razlog	актове 2481	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_ruse	актове 14353	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_sandanski	актове 2329	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_teteven	актове 1973	защитна страница 0	празен текст 0
+court-archive-rs-ruse	rs_troyan	актове 2300	защитна страница 0	празен текст 0
+court-archive-rs-ruse	(25 сек)
+court-archive-rs-shumen	rs_asenovgrad	актове 3261	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_dulovo	актове 1773	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_isperih	актове 1941	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_karlovo	актове 2913	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_kubrat	актове 2053	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_npazar	актове 3696	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_omurtag	актове 1547	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_panagyurishte	актове 1143	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_parvomay	актове 1027	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_pazardzhik	актове 23513	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_peshtera	актове 4878	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_popovo	актове 1995	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_razgrad	актове 11365	защитна страница 0	празен текст 93
+court-archive-rs-shumen	rs_shumen	актове 6789	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_silistra	актове 3280	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_targovishte	актове 5356	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_tutrakan	актове 1509	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_velingrad	актове 1737	защитна страница 0	празен текст 0
+court-archive-rs-shumen	rs_vpreslav	актове 1619	защитна страница 0	празен текст 0
+court-archive-rs-shumen	(14 сек)
+court-archive-rs-sliven	rs_elhovo	актове 534	защитна страница 0	празен текст 0
+court-archive-rs-sliven	rs_kotel	актове 3734	защитна страница 0	празен текст 0
+court-archive-rs-sliven	rs_nzagora	актове 1386	защитна страница 0	празен текст 0
+court-archive-rs-sliven	rs_sliven	актове 8783	защитна страница 0	празен текст 0
+court-archive-rs-sliven	rs_topolovgrad	актове 88	защитна страница 0	празен текст 0
+court-archive-rs-sliven	rs_yambol	актове 2558	защитна страница 0	празен текст 0
+court-archive-rs-sliven	(2 сек)
+court-archive-rs-sofia-obl	rs_balchik	актове 1110	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_botevgrad	актове 4437	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_breznik	актове 2410	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_devnya	актове 2051	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_dobrich	актове 4524	защитна страница 0	празен текст 5
+court-archive-rs-sofia-obl	rs_etropole	актове 687	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_gtoshevo	актове 1836	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_ihtiman	актове 4714	защитна страница 0	празен текст 9
+court-archive-rs-sofia-obl	rs_kavarna	актове 944	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_kostinbrod	актове 2681	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_pernik	актове 11738	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_pirdop	актове 1738	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_provadiya	актове 3040	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_radomir	актове 2582	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_samokov	актове 2323	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_slivnitsa	актове 3416	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_svoge	актове 1425	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_tervel	актове 568	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	rs_tran	актове 387	защитна страница 0	празен текст 0
+court-archive-rs-sofia-obl	(14 сек)
+court-archive-rs-stzagora	rs_aytos	актове 2205	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_burgas	актове 14849	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_chirpan	актове 1804	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_dimitrovgrad	актове 3094	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_galabovo	актове 1680	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_harmanli	актове 3257	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_haskovo	актове 8912	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_karnobat	актове 1290	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_kazanlak	актове 7942	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_mtarnovo	актове 388	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_nesebar	актове 2509	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_pomorie	актове 1358	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_radnevo	актове 2762	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_sredets	актове 882	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_stzagora	актове 13823	защитна страница 0	празен текст 3
+court-archive-rs-stzagora	rs_svilengrad	актове 6107	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	rs_tsarevo	актове 1394	защитна страница 0	празен текст 0
+court-archive-rs-stzagora	(16 сек)
+court-archive-rs-vratsa	rs_belogradchik	актове 1597	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_berkovitsa	актове 2663	защитна страница 0	празен текст 1
+court-archive-rs-vratsa	rs_bslatina	актове 2632	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_elhovo	актове 2687	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_knezha	актове 6754	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_kotel	актове 4865	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_kozloduy	актове 2371	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_kula	актове 2375	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_lom	актове 8565	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_mezdra	актове 1369	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_montana	актове 6832	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_nzagora	актове 1652	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_oryahovo	актове 1068	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_sliven	актове 16976	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_topolovgrad	актове 533	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_vidin	актове 9494	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	rs_vratsa	актове 10466	защитна страница 0	празен текст 13
+court-archive-rs-vratsa	rs_yambol	актове 9947	защитна страница 0	празен текст 0
+court-archive-rs-vratsa	(14 сек)
+court-archive-rs-vtarnovo	rs_ardino	актове 140	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_chepelare	актове 539	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_devin	актове 772	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_dryanovo	актове 1165	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_elena	актове 1520	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_gabrovo	актове 8065	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_goryahovitsa	актове 9974	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_ivaylovgrad	актове 225	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_kardzhali	актове 1920	защитна страница 0	празен текст 4
+court-archive-rs-vtarnovo	rs_krumovgrad	актове 541	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_madan	актове 1175	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_momchilgrad	актове 1560	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_pavlikeni	актове 1405	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_sevlievo	актове 2915	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_smolyan	актове 4323	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_svishtov	актове 2267	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_tryavna	актове 720	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_vtarnovo	актове 13348	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	rs_zlatograd	актове 840	защитна страница 0	празен текст 0
+court-archive-rs-vtarnovo	(9 сек)
+court-archive-ruse	adms_ruse	актове 19842	защитна страница 0	празен текст 1
+court-archive-ruse	os_ruse	актове 10358	защитна страница 2087	празен текст 3
+court-archive-ruse	(7 сек)
+court-archive-sgs	sgs	актове 104199	защитна страница 0	празен текст 191
+court-archive-sgs	(67 сек)
+court-archive-shumen	adms_shumen	актове 9417	защитна страница 0	празен текст 1
+court-archive-shumen	os_shumen	актове 5792	защитна страница 0	празен текст 0
+court-archive-shumen	(4 сек)
+court-archive-sliven	adms_sliven	актове 3118	защитна страница 0	празен текст 0
+court-archive-sliven	adms_targovishte	актове 8844	защитна страница 0	празен текст 0
+court-archive-sliven	os_sliven	актове 11304	защитна страница 0	празен текст 0
+court-archive-sliven	os_targovishte	актове 4696	защитна страница 0	празен текст 0
+court-archive-sliven	(7 сек)
+court-archive-sofia	adms_sofia_o	актове 24003	защитна страница 0	празен текст 0
+court-archive-sofia	os_sofia	актове 19728	защитна страница 3487	празен текст 0
+court-archive-sofia	(10 сек)
+court-archive-srs	srs	актове 316	защитна страница 0	празен текст 0
+court-archive-srs	(1 сек)
+court-archive-srs-b	srs	актове 4010	защитна страница 0	празен текст 0
+court-archive-srs-b	(1 сек)
+court-archive-srs-c	srs	актове 322	защитна страница 0	празен текст 0
+court-archive-srs-c	(0 сек)
+court-archive-stzagora	adms_stzagora	актове 41182	защитна страница 1540	празен текст 0
+court-archive-stzagora	os_stzagora	актове 12758	защитна страница 568	празен текст 0
+court-archive-stzagora	(13 сек)
+court-archive-template	(0 сек)
+court-archive-tr	oldsac	актове 86	защитна страница 0	празен текст 10
+court-archive-tr	(1 сек)
+court-archive-varna	adms_varna	актове 64909	защитна страница 0	празен текст 1
+court-archive-varna	os_varna	актове 27756	защитна страница 0	празен текст 0
+court-archive-varna	rs_varna	актове 50088	защитна страница 0	празен текст 3
+court-archive-varna	(44 сек)
+court-archive-vidin	adms_vidin	актове 4864	защитна страница 0	празен текст 0
+court-archive-vidin	adms_vratsa	актове 3568	защитна страница 0	празен текст 0
+court-archive-vidin	os_vidin	актове 4923	защитна страница 0	празен текст 0
+court-archive-vidin	os_vratsa	актове 6216	защитна страница 0	празен текст 0
+court-archive-vidin	(7 сек)
+court-archive-vtarnovo	adms_vtarnovo	актове 15420	защитна страница 0	празен текст 0
+court-archive-vtarnovo	os_vtarnovo	актове 7036	защитна страница 0	празен текст 0
+court-archive-vtarnovo	(5 сек)
+court-archive-yambol	adms_yambol	актове 18156	защитна страница 0	празен текст 0
+court-archive-yambol	os_yambol	актове 8481	защитна страница 593	празен текст 0
+court-archive-yambol	(7 сек)
+КРАЙ
