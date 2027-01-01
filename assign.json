@@ -1,0 +1,70 @@
+{
+ "assign": [
+  {
+   "to": "as-plovdiv",
+   "from": "w2",
+   "court": "rs_dryanovo",
+   "phase": 2,
+   "label": "РС Дряново",
+   "date": "2027-01-01 02:55 UTC",
+   "task": {
+    "court": "rs_dryanovo",
+    "label": "РС Дряново",
+    "code": "RC422",
+    "phase": 2,
+    "kinds": [
+     "01",
+     "02"
+    ],
+    "case_years": [
+     2014,
+     2013,
+     2012,
+     2011,
+     2010
+    ],
+    "size_2021": 735,
+    "only_case_kinds": {
+     "02": [
+      "АНД",
+      "ЧАНД"
+     ]
+    },
+    "only_decisions": true
+   }
+  },
+  {
+   "to": "as-plovdiv",
+   "from": "w2",
+   "court": "rs_tryavna",
+   "phase": 2,
+   "label": "РС Трявна",
+   "date": "2027-01-01 02:55 UTC",
+   "task": {
+    "court": "rs_tryavna",
+    "label": "РС Трявна",
+    "code": "RC424",
+    "phase": 2,
+    "kinds": [
+     "01",
+     "02"
+    ],
+    "case_years": [
+     2014,
+     2013,
+     2012,
+     2011,
+     2010
+    ],
+    "size_2021": 459,
+    "only_case_kinds": {
+     "02": [
+      "АНД",
+      "ЧАНД"
+     ]
+    },
+    "only_decisions": true
+   }
+  }
+ ]
+}
