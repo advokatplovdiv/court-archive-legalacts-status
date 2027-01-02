@@ -65,6 +65,72 @@
     },
     "only_decisions": true
    }
+  },
+  {
+   "to": "os-plovdiv",
+   "from": "w2",
+   "court": "rs_berkovitsa",
+   "phase": 2,
+   "label": "РС Берковица",
+   "date": "2027-01-02 01:21 UTC",
+   "task": {
+    "court": "rs_berkovitsa",
+    "label": "РС Берковица",
+    "code": "RC161",
+    "phase": 2,
+    "kinds": [
+     "01",
+     "02"
+    ],
+    "case_years": [
+     2014,
+     2013,
+     2012,
+     2011,
+     2010
+    ],
+    "size_2021": 1270,
+    "only_case_kinds": {
+     "02": [
+      "АНД",
+      "ЧАНД"
+     ]
+    },
+    "only_decisions": true
+   }
+  },
+  {
+   "to": "os-plovdiv",
+   "from": "w2",
+   "court": "rs_belogradchik",
+   "phase": 2,
+   "label": "РС Белоградчик",
+   "date": "2027-01-02 01:21 UTC",
+   "task": {
+    "court": "rs_belogradchik",
+    "label": "РС Белоградчик",
+    "code": "RC131",
+    "phase": 2,
+    "kinds": [
+     "01",
+     "02"
+    ],
+    "case_years": [
+     2014,
+     2013,
+     2012,
+     2011,
+     2010
+    ],
+    "size_2021": 1027,
+    "only_case_kinds": {
+     "02": [
+      "АНД",
+      "ЧАНД"
+     ]
+    },
+    "only_decisions": true
+   }
   }
  ]
 }
